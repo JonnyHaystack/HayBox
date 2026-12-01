@@ -127,7 +127,7 @@ If you are adding a new device config/PlatformIO environment, you will have to a
 
 ### Default button holds
 
-<img width="1492" height="830" alt="image" src="https://github.com/user-attachments/assets/1725b3db-f5d6-4dd0-8883-70178bb9690f" />
+![Default button layout with HayBox button names, Pico GPIO pins, and default bindings](docs/images/default-button-mapping.png)
 
 #### Config mode
 
